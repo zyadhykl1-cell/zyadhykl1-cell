@@ -13,10 +13,11 @@ Android app developer from Egypt. I build mobile apps with Arabic-first design, 
 
 ## Portfolio
 
-[ziad-haykal-portfolio.surge.sh](https://ziad-haykal-portfolio.surge.sh)
+[ziad-haykal.surge.sh](https://ziad-haykal.surge.sh)
 
 ## Tech
 
 Android (Java/Kotlin), Web (HTML, CSS, JavaScript), UI animation.
 
 Source code for my apps is kept in private repositories.
+
